@@ -1,10 +1,10 @@
 {
-  "version": "V2.9.4",
+  "version": "V2.9.5",
   "published_at": "2026-12-24",
-  "setup_file": "DP_V2.9.4_Setup.exe",
-  "size": 128858997,
-  "sha256": "4cec9f652853f58eb2100b0a334c1f934919774919b8ff620f11d624215824c5",
-  "url": "https://github.com/xjj2946148496/dapintianxianjue/releases/download/V2.9.4/DP_V2.9.4_Setup.exe",
+  "setup_file": "DP_V2.9.5_Setup.exe",
+  "size": 128895004,
+  "sha256": "76d860de5625536d0f9d793cf70efa0e929257e2d1d80ff7f995ef7a24ee8970",
+  "url": "https://github.com/xjj2946148496/dapintianxianjue/releases/download/V2.9.5/DP_V2.9.5_Setup.exe",
   "fallback_urls": [],
-  "notes": "版本 V2.9.4 更新；详细功能说明见软件内「设置 → 版本功能」。"
+  "notes": "版本 V2.9.5 更新；详细功能说明见软件内「设置 → 版本功能」。"
 }
