@@ -1,10 +1,10 @@
 {
-  "version": "V2.8.8",
+  "version": "V2.8.9",
   "published_at": "2026-12-23",
-  "setup_file": "_V2.8.8_Setup.exe",
-  "size": 94144230,
-  "sha256": "52a6fe9fa32a894371b7141579233ab6f1dcb7b6a7745ba770d95de800ae3960",
-  "url": "https://github.com/xjj2946148496/dapintianxianjue/releases/download/v2.8.8/_V2.8.8_Setup.exe",
+  "setup_file": "DP_V2.8.9_Setup.exe",
+  "size": 128830232,
+  "sha256": "d5c331b6cb95a2399ae00a07d6a1b92aa9c1a7387334ad8c4ba027a084bb548f",
+  "url": "https://github.com/xjj2946148496/dapintianxianjue/releases/download/V2.8.9/DP_V2.8.9_Setup.exe",
   "fallback_urls": [],
-  "notes": "版本 V2.8.8 更新；详细功能说明见软件内「设置 → 版本功能」。"
+  "notes": "版本 V2.8.9 更新；详细功能说明见软件内「设置 → 版本功能」。"
 }
