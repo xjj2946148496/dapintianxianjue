@@ -1,10 +1,10 @@
 {
-  "version": "V3.0.8",
+  "version": "V3.0.9",
   "published_at": "2026-12-24",
-  "setup_file": "DP_V3.0.8_Setup.exe",
-  "size": 220279909,
-  "sha256": "db285515aa91debe158b7ff7da08127d013049b9e4bc90537548ce1477bb030c",
-  "url": "https://github.com/xjj2946148496/dapintianxianjue/releases/download/V3.0.8/DP_V3.0.8_Setup.exe",
+  "setup_file": "DP_V3.0.9_Setup.exe",
+  "size": 220282543,
+  "sha256": "c1180e332db6eaf921baf55142530807aad4ba5a3e795d5a6ed917da401144ef",
+  "url": "https://github.com/xjj2946148496/dapintianxianjue/releases/download/V3.0.9/DP_V3.0.9_Setup.exe",
   "fallback_urls": [],
-  "notes": "版本 V3.0.8 更新；详细功能说明见软件内「设置 → 版本功能」。"
+  "notes": "版本 V3.0.9 更新；详细功能说明见软件内「设置 → 版本功能」。"
 }
